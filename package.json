@@ -1,0 +1,12 @@
+{
+  "name": "base-builder-farm",
+  "version": "1.0.0",
+  "scripts": {
+    "deploy:auto": "npx hardhat run scripts/deploy-auto-verify.js --network base"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.20.1"
+  }
+}
